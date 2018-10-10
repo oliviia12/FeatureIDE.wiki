@@ -19,3 +19,15 @@ You can search for constraints by using the searchbox. You can access the search
 When selecting Features in the Feature Diagram Editor the Constraint View will only show the constraints that are connected to this Feature (i.e. constraints that contain the selected feature). This also works with multiple selection. \
 On the other side, when you select a constraint in the Constraint View, the connected features will be highlighted in the Feature Diagram Editor. You can also use the "Focus on contained Features" function. This can be accessed when right clicking on a constraint and will collapse all features that are not connected with the constraint. 
 
+**Constraint View Context Menu:** The Context Menu is accessable by right-clicking on a Constraint in the table.
+All available function there to the same as they do when you don't use the Constraint View. Functions are:
+* Create Constraint
+* Focus on contained Features
+* Focus in Explanation
+* Edit Constraint
+* Delete 
+
+To learn more about these functions, look here: _https://github.com/FeatureIDE/FeatureIDE/wiki/Feature-Model-Editor-Context-Menus_
+
+
+
