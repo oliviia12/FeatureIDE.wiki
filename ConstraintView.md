@@ -1,4 +1,4 @@
-The **ConstaintView** for **FeatureIDE-projects** is a new way to manage the constaints from your FeatureModel. \
+The **ConstaintView** for **FeatureIDE-projects** is a new way to manage the constraints from your FeatureModel. \
 In this View all constraints from a Feature Model will be shown in a table.
 
 ## 1: How to open the constraint view
@@ -13,7 +13,8 @@ The Constraint View was added to FeatureIDE to give users a better way to manage
 With this View it will be much easier to group, search for, edit constraint and more.
 
 **Searching for Constraints:** \
-You can search for constraints by using the searchbox. You can access the searchbox by pressing _CTRL + F_ or just click on it. You can also search by typing in regular expressions (RegEx). The RegEx used for this search is the standard Java RegEx that can be use on a String (in Java). See here for more information: _https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html_
+You can search for constraints by using the searchbox. You can access the searchbox by pressing _CTRL + F_ or just click on it. You can also search by typing in regular expressions (RegEx). The RegEx used for this search is the standard Java RegEx that can be use on a String (in Java). See here for more information: _https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html_ \
+_**hint:** you may sort your constraints by adding Hashtags to the beginning of the description._
 
 **Connection between Features and Constraints:** \
 When selecting Features in the Feature Diagram Editor the Constraint View will only show the constraints that are connected to this Feature (i.e. constraints that contain the selected feature). This also works with multiple selection. \
@@ -25,7 +26,8 @@ All available function there to the same as they do when you don't use the Const
 _creates a new constraint with the Constraint Dialog_
 * Focus on contained Features \
 _collapses all features instead of the ones that are connected with the selected constraint_
-* Focus on Explanation
+* Focus on Explanation \
+_collapses all features that are not connected to the explanation
 * Edit Constraint \
 _edit the selected constraint with the Constraint Dialog_
 * Delete \
@@ -40,7 +42,7 @@ _refreshes the view_
 * Create Constraint \
 _creates a new constraint with the Constraint Dialog_ 
 
-To learn more about these functions, you may look here: _https://github.com/FeatureIDE/FeatureIDE/wiki/Feature-Model-Editor-Context-Menus_
+To learn more about these functions, look here: _https://github.com/FeatureIDE/FeatureIDE/wiki/Feature-Model-Editor-Context-Menus_
 
 **Shortcuts:** \
 Shortcuts exist for the following functions:
