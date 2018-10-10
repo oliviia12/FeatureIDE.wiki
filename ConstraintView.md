@@ -12,4 +12,10 @@ When you now open a Feature Model the constraints won't be visible in the Featur
 The Constraint View was added to FeatureIDE to give users a better way to manage projects with a large amount of constraints.
 With this View it will be much easier to group, search for, edit constraint and more.
 
-**Searching for Constraints:** You can search for constraints by using the searchbox. You can access the searchbox by pressing _CTRL + F_ or just click on it. You can also search by typing in regular expressions (RegEx). The RegEx used for this search is the standard java RegEx that can be use on a String. See here for more information: _https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html_
+**Searching for Constraints:** \
+You can search for constraints by using the searchbox. You can access the searchbox by pressing _CTRL + F_ or just click on it. You can also search by typing in regular expressions (RegEx). The RegEx used for this search is the standard Java RegEx that can be use on a String (in Java). See here for more information: _https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html_
+
+**Connection between Features and Constraints:** \
+When selecting Features in the Feature Diagram Editor the Constraint View will only show the constraints that are connected to this Feature (i.e. constraints that contain the selected feature). This also works with multiple selection. \
+On the other side, when you select a constraint in the Constraint View, the connected features will be highlighted in the Feature Diagram Editor. You can also use the "Focus on contained Features" function. This can be accessed when right clicking on a constraint and will collapse all features that are not connected with the constraint. 
+
