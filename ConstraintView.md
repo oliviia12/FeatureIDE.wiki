@@ -1,7 +1,7 @@
 The **Constaint View** for **FeatureIDE-projects** is a new way to manage the constraints from your FeatureModel. \
 In this View all constraints from a Feature Model will be shown in a table.
 
-![Constraint View:](https://github.com/oliviia12/FeatureIDE.wiki.git/viewPicture)
+![Constraint View:](https://github.com/oliviia12/FeatureIDE/wiki/viewPicture)
 
 ## 1: How to open the constraint view
 
