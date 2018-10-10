@@ -1,5 +1,7 @@
-The **ConstaintView** for **FeatureIDE-projects** is a new way to manage the constraints from your FeatureModel. \
+The **Constaint View** for **FeatureIDE-projects** is a new way to manage the constraints from your FeatureModel. \
 In this View all constraints from a Feature Model will be shown in a table.
+
+![Constraint View:](https://github.com/oliviia12/FeatureIDE.wiki.git/viewPicture)
 
 ## 1: How to open the constraint view
 
@@ -20,7 +22,9 @@ _**hint:** you may sort your constraints by adding Hashtags to the beginning of 
 When selecting Features in the Feature Diagram Editor the Constraint View will only show the constraints that are connected to this Feature (i.e. constraints that contain the selected feature). This also works with multiple selection. \
 On the other side, when you select a constraint in the Constraint View, the connected features will be highlighted in the Feature Diagram Editor. You can also use the "Focus on contained Features" function. This can be accessed when right clicking on a constraint and will collapse all features that are not connected with the constraint. 
 
-**Constraint View Context Menu:** The Context Menu is accessable by right-clicking on a Constraint in the table.
+**Constraint View Context Menu:** \
+![Context Menu:](https://github.com/oliviia12/FeatureIDE.wiki.git/contextMenuPicture)
+The Context Menu is accessable by right-clicking on a Constraint in the table.
 All available function there to the same as they do when you don't use the Constraint View. Functions are:
 * Create Constraint \
 _creates a new constraint with the Constraint Dialog_
@@ -34,6 +38,7 @@ _edit the selected constraint with the Constraint Dialog_
 _deletes the selected constraint (multiple selection possible)_
 
 **Constraint View ToolBar:** \
+![ToolBar:](https://github.com/oliviia12/FeatureIDE.wiki.git/ToolBar)
 The toolbar on the upper right from the view got some nice functions, too:
 * Show/Hide Collapsed Constraints \
 _Shows/Hides constraints that are connected to collapsed features (hide on default)_
