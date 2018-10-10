@@ -21,13 +21,35 @@ On the other side, when you select a constraint in the Constraint View, the conn
 
 **Constraint View Context Menu:** The Context Menu is accessable by right-clicking on a Constraint in the table.
 All available function there to the same as they do when you don't use the Constraint View. Functions are:
-* Create Constraint
-* Focus on contained Features
-* Focus in Explanation
-* Edit Constraint
-* Delete 
+* Create Constraint \
+_creates a new constraint with the Constraint Dialog_
+* Focus on contained Features \
+_collapses all features instead of the ones that are connected with the selected constraint_
+* Focus on Explanation
+* Edit Constraint \
+_edit the selected constraint with the Constraint Dialog_
+* Delete \
+_deletes the selected constraint (multiple selection possible)_
 
-To learn more about these functions, look here: _https://github.com/FeatureIDE/FeatureIDE/wiki/Feature-Model-Editor-Context-Menus_
+**Constraint View ToolBar:** \
+The toolbar on the upper right from the view got some nice functions, too:
+* Show/Hide Collapsed Constraints \
+_Shows/Hides constraints that are connected to collapsed features (hide on default)_
+* Refresh View \
+_refreshes the view_
+* Create Constraint \
+_creates a new constraint with the Constraint Dialog_ 
+
+To learn more about these functions, you may look here: _https://github.com/FeatureIDE/FeatureIDE/wiki/Feature-Model-Editor-Context-Menus_
+
+**Shortcuts:** \
+Shortcuts exist for the following functions:
+* set focus on the search box **[CTRL + F]**
+* deselect the current selected constraint **[ESC]**
+* Delete Constraint **[DEL]**
+* Undo **[CTRL + Z]**
+* Redo **[CTRL + SHIFT + Z]**
+ 
 
 
 
