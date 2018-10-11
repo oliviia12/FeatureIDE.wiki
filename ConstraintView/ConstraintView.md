@@ -1,4 +1,4 @@
-The **constaint view** for **FeatureIDE-projects** is a new way to manage the constraints from your feature model. \
+The **constraint view** for **FeatureIDE-projects** is a new way to manage the constraints from your feature model. \
 In this view all constraints from a feature model will be shown in a table.
 
 ![](https://github.com/oliviia12/FeatureIDE/wiki/ConstraintView/viewPicture.png)
@@ -7,7 +7,7 @@ In this view all constraints from a feature model will be shown in a table.
 
 To open the constrant view just open your Eclipse with FeatureIDE and go to _**Window > Show View > Feature Model Constraints**_.
 
-When you now open a feature model the constraints won't be visible in the feature diagram editor anymore. Instead you see them in the constaint view. If you close the constraint view, the constraints will be visible in the feature diagram editor again. 
+When you now open a feature model the constraints won't be visible in the feature diagram editor anymore. Instead you see them in the constraint view. If you close the constraint view, the constraints will be visible in the feature diagram editor again. 
 
 ## 2: how to manage constraints in the constraint view
 
@@ -24,14 +24,14 @@ On the other side, when you select a constraint in the constraint view, the conn
 
 ## 3: helpful features
 
-To give the user even more support, the constraint view got a lot of helpful features. With this features, editing constraints will be much easier and faster than before.
+To support the user during his work, the constraint view got a lot of helpful features. With this features, editing constraints will be much easier and faster than before.
 
 **constraint view context menu:** 
 
 ![](https://github.com/oliviia12/FeatureIDE/wiki/ConstraintView/contextMenuPicture.png)
 
 The context menu is accessable by right-clicking on a constraint in the table.
-All available functions there do the same as they do when you don't use the Constraint View. Functions are:
+All available functions there do the same as they do when you don't use the constraint view. Functions are:
 * Create Constraint \
 _creates a new constraint with the Constraint Dialog_
 * Focus on contained Features \
@@ -47,7 +47,7 @@ _deletes the selected constraint (multiple selection possible)_
 
 ![](https://github.com/oliviia12/FeatureIDE/wiki/ConstraintView/ToolBar.png)
 
-The toolbar on the upper right from the view got some nice functions, too:
+The upper right toolbar contains following functions:
 * Show/Hide Collapsed Constraints \
 _Shows/Hides constraints that are connected to collapsed features (hide on default)_
 * Refresh View \
