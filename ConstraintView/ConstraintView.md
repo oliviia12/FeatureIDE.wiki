@@ -1,6 +1,8 @@
 The **constaint view** for **FeatureIDE-projects** is a new way to manage the constraints from your feature model. \
 In this view all constraints from a feature model will be shown in a table.
 
+![](https://github.com/oliviia12/FeatureIDE/wiki/ConstraintView/viewPicture.png)
+
 ## 1: how to open the constraint view
 
 To open the constrant view just open your Eclipse with FeatureIDE and go to _**Window > Show View > Feature Model Constraints**_.
@@ -24,7 +26,11 @@ On the other side, when you select a constraint in the constraint view, the conn
 
 To give the user even more support, the constraint view got a lot of helpful features. With this features, editing constraints will be much easier and faster than before.
 
-**constraint view context menu:** The context menu is accessable by right-clicking on a constraint in the table.
+**constraint view context menu:** 
+
+![](https://github.com/oliviia12/FeatureIDE/wiki/ConstraintView/contextMenuPicture.png)
+
+The context menu is accessable by right-clicking on a constraint in the table.
 All available functions there do the same as they do when you don't use the Constraint View. Functions are:
 * Create Constraint \
 _creates a new constraint with the Constraint Dialog_
@@ -37,7 +43,10 @@ _edit the selected constraint with the Constraint Dialog_
 * Delete \
 _deletes the selected constraint (multiple selection possible)_
 
-**constraint view toolbar:** \
+**constraint view toolbar:** 
+
+![](https://github.com/oliviia12/FeatureIDE/wiki/ConstraintView/ToolBar.png)
+
 The toolbar on the upper right from the view got some nice functions, too:
 * Show/Hide Collapsed Constraints \
 _Shows/Hides constraints that are connected to collapsed features (hide on default)_
